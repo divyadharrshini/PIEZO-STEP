@@ -10,19 +10,17 @@ The system demonstrates how everyday human activities can be utilized for energy
 To develop a smart floor tile system that harvests energy from footsteps and converts it into electrical energy for storage and monitoring.
 
 ## ⚙️ Working Principle
-1. Human footsteps apply pressure to the smart floor tile.
-2. Piezoelectric sensors convert mechanical pressure into electrical pulses.
-3. A bridge rectifier converts the generated pulses into DC.
-4. A capacitor stores the generated electrical energy.
-5. LED indicators and voltage monitoring help observe the output.
+1.When a person steps on the platform, pressure is applied to the piezoelectric discs.
+2.The piezoelectric discs generate electrical voltage in response to the applied pressure.
+3.The generated electrical output is supplied to the connected circuit.
+4.Arduino UNO is used to monitor the generated voltage and process the input.
+5.The output is demonstrated using the connected LED or display.
 
 ## 🔧 Components Used
 - Arduino Uno
 - Piezoelectric Sensors
-- Bridge Rectifier
 - Capacitor
 - LED Indicators
-- Smart Floor Tile
 
 ## 💻 Technologies Used
 - Arduino IDE
@@ -33,10 +31,6 @@ To develop a smart floor tile system that harvests energy from footsteps and con
 - Footstep energy harvesting
 - Sustainable energy demonstrations
 - Low-power electronic applications
-
-## 📂 Repository Structure
-- `Arduino_Code/` – Arduino source code
-- `Images/` – Project photographs
 
 ## 🚀 Future Scope
 - Improving energy harvesting efficiency
