@@ -1,0 +1,12 @@
+# Components Used – PiezoStep
+
+The following components are used in our project:
+
+1. Arduino UNO
+2. Piezoelectric Discs
+3. Capacitor
+4. LED
+5. Connecting Wires
+6. LCD Display (if used)
+
+Each component plays an important role in generating, storing, and monitoring electrical energy produced through footstep pressure.
