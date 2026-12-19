@@ -10,17 +10,19 @@ The system demonstrates how everyday human activities can be utilized for energy
 To develop a smart floor tile system that harvests energy from footsteps and converts it into electrical energy for storage and monitoring.
 
 ## ⚙️ Working Principle
-1.When a person steps on the platform, pressure is applied to the piezoelectric discs.
-2.The piezoelectric discs generate electrical voltage in response to the applied pressure.
-3.The generated electrical output is supplied to the connected circuit.
-4.Arduino UNO is used to monitor the generated voltage and process the input.
-5.The output is demonstrated using the connected LED or display.
+1. When a person steps on the platform, pressure is applied to the piezoelectric discs.
+2. The piezoelectric discs generate electrical voltage due to the applied pressure.
+3. The generated electrical output is connected to an LED, which demonstrates the generated energy.
+4. Arduino UNO is also connected to the piezoelectric discs to monitor the generated voltage.
+5. The Arduino processes the input and helps display the generated voltage 
 
 ## 🔧 Components Used
 - Arduino Uno
-- Piezoelectric Sensors
+- Piezoelectric Discs
 - Capacitor
 - LED Indicators
+- Breadboard
+- Connecting wires
 
 ## 💻 Technologies Used
 - Arduino IDE
